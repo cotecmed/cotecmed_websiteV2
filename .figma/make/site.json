@@ -1,0 +1,10 @@
+{
+  "description": "Offers comprehensive dental services and a biomedical management platform for inventory control, maintenance requests, and virtual records to streamline healthcare operations.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
