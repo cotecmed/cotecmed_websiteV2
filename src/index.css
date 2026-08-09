@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme inline {
+  --color-brand-dark: #1d4652;
+  --color-brand-teal: #168393;
+  --color-brand-light: #c8d2d3;
+  --color-brand-accent: #0fa3b1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Yu Gothic UI Light', 'Segoe UI', Tahoma, sans-serif;
+  background: #f5f8f9;
+  color: #1f2937;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Montserrat', sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #168393;
+  border-radius: 3px;
+}
